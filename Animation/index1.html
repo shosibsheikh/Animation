@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container div{   
+        background-image: url(BOX.jpg);
+        background-size: cover;
+        border-radius: 200px;
+        text-align: center;
+        width: 350px;
+        height: 350px;
+        animation-name: circle;
+        border: solid;
+        animation-duration: 4s;
+        animation-duration: normal;
+        animation-iteration-count: infinite;
+        }
+        @keyframes circle{
+        0%{
+            transform: translate(0,0);
+            background-image: url(BOX1.jpg);
+        }
+        25% {
+            transform: translate(250px,0);
+            background-image: url(BOX2.jpg);
+        }
+        50%{
+            transform: translate(250px,250px);  
+            background-image: url(BOX3.jpg);
+        }   
+        75%{
+            transform: translate(0,250px);
+            background-image: url(BOX4.jpg);
+        }  
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div></div>
+    </div>
+</body>
+</html>

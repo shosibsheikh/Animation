@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .mybox {
+            background-image: url(tr\ img3.jpg);
+            /* background-color: greenyellow; */
+            width: 600px;
+            height: 300px;
+            animation-name: colors;
+            animation-duration: 20s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+
+        @keyframes colors {
+            0% {
+                background-image: url(tr\ img2.jpg);
+                background-size: cover;
+                /* background-color: blueviolet; */
+            }
+
+            20% {
+                background-image: url(tr\ img.jpg);
+                background-size: cover;
+                /* background-color: blue; */
+            }
+
+            40% {
+                /* background-color: brown; */
+                background-image: url(trimg1.jpg);
+                background-size: cover;
+            }
+        }
+
+        .rotate-box {
+            background-image: url(tr\ img2.jpg);
+            background-size: cover;
+            /* background-color: brown; */
+            width: 300px;
+            height: 300px;
+            margin-top: 50px;
+            margin-left: 700px;
+            border-radius: 200px;
+            animation-name: rotatebox;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+
+        @keyframes rotatebox {
+            from {
+                transform: rotate(0deg);
+                background-image: url(tr\ img3.jpg);
+                background-size: cover;
+                /* background-color: greenyellow; */
+            }
+
+            to {
+                transform: rotate(360deg);
+                background-image: url(tr\ img.jpg);
+                background-size: cover;
+                /* background-color: gray;   */
+            }
+        }
+
+        .moving-box div{
+            margin-top: 400px;
+           /* background-color: bisque; */
+           background-image: url(trimg1.jpg);
+           background-size: cover;
+            width: 200px;
+            height: 200px;
+            animation-name: main_box;
+            animation-duration: 20s;
+            position: absolute;
+            top: 0;
+            left: 0;
+            animation-iteration-count: infinite;
+            animation-timing-function: ease;
+        }
+
+        @keyframes main_box {
+            0% {
+                top: 0;
+                left: 0;
+                /* background-image: url(tr\ img.jpg); */
+            }
+
+            25% {
+                top: 0;
+                left: 30%;
+                /* background-image: url(tr3\ img.jpg); */
+            }
+
+            50% {
+                top: 30%;
+                left: 30%;
+                /* background-image: url(tr2\ img.jpg); */
+            }
+
+            75% {
+                top: 30%;
+                left: 0%;
+                background-image: url(trimg1.jpg);
+            }
+
+            100% {
+                top: 0;
+                left: 0;
+                background-image: url(trimg1.jpg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="mybox"></div>
+    <div class="rotate-box"></div>
+    <section class="moving-box">
+        <div></div>
+    </section>
+</body>
+
+</html>
